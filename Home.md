@@ -13,7 +13,7 @@
 </repository>
 <repository>
     <id>ebi-repo-snapshots</id>
-    <name>EBI Repository</name>
+    <name>EBI Snapshot Repository</name>
     <url>http://www.ebi.ac.uk/~maven/m2repo_snapshots/</url>
 </repository>
 ```
@@ -25,3 +25,4 @@
     <version>1.0-SNAPSHOT</version>
 </dependency>
 ```
+Please note that the lib-metadata is only available in the snapshot repository.
